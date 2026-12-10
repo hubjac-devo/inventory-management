@@ -54,6 +54,8 @@ npm install && npm run dev
 - `GET /api/dashboard/summary` - All filters
 - `GET /api/demand`, `/api/backlog` - No filters
 - `GET /api/spending/*` - Summary, monthly, categories, transactions
+- `GET /api/restocking/recommendations?budget=N` - Forecast items ranked by shortfall (forecast demand minus stock), greedily filled within budget (last item may be partial)
+- `POST /api/restocking/orders` / `GET /api/restocking/orders` - Submit/list restocking orders. In-memory only (reset on restart). Prices and lead times are recomputed server-side; lead time = longest category lead time among the lines (`CATEGORY_LEAD_TIME_DAYS` in `main.py`)
 
 ## Common Issues
 1. Use unique keys in v-for (not `index`) - use `sku`, `month`, etc.

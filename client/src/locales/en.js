@@ -5,6 +5,7 @@ export default {
     inventory: 'Inventory',
     orders: 'Orders',
     finance: 'Finance',
+    restocking: 'Restocking',
     demandForecast: 'Demand Forecast',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
@@ -112,6 +113,12 @@ export default {
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
     quantity: 'Qty',
+    submittedOrders: 'Submitted Orders',
+    noSubmittedOrders: 'No submitted orders yet',
+    leadTime: 'Lead Time',
+    leadTimeDays: '{days} days',
+    submittedDate: 'Submitted',
+    loadSubmittedError: 'Failed to load submitted orders',
     table: {
       orderNumber: 'Order Number',
       orderId: 'Order ID',
@@ -126,6 +133,34 @@ export default {
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Choose a budget and get recommended purchase quantities based on forecast demand',
+    budget: 'Budget',
+    totalCost: 'Total Cost',
+    remainingBudget: 'Remaining Budget',
+    leadTime: 'Estimated Lead Time',
+    leadTimeDays: '{days} days',
+    recommendedItems: 'Recommended Items',
+    noAffordable: 'Nothing is affordable at this budget. Increase the budget to see recommendations.',
+    loadError: 'Failed to load recommendations',
+    placeOrder: 'Place Order',
+    submitting: 'Submitting...',
+    orderSuccess: 'Order {orderNumber} submitted. Expected delivery: {date}',
+    orderError: 'Failed to place order',
+    table: {
+      sku: 'SKU',
+      name: 'Name',
+      category: 'Category',
+      shortfall: 'Shortfall',
+      quantity: 'Qty',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
     }
   },
 
